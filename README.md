@@ -1,167 +1,100 @@
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                    h4wkzHD :: PROFILE README                    -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:0d1117,100:00ff9f&height=220&section=header&text=h4wkzHD&fontSize=80&fontColor=00ff9f&fontAlignY=40&desc=%3E%20root@h4wkz:~%23%20./init_profile.sh&descAlignY=65&descSize=18&stroke=00ff9f&strokeWidth=1" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,40:ff2a6d,60:7700ff,100:05d9e8&height=4" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00FF9F&center=true&vCenter=true&width=650&lines=%5B%2B%5D+Infrastructure+%26+Cybers%C3%A9curit%C3%A9;%5B%2B%5D+Blue+Team+%7C+SOC+%7C+Detection+Engineering;%5B%2B%5D+Cloud+Security+%E2%80%94+Azure+%2F+AWS+%2F+GCP;%5B%2B%5D+Homelab+Proxmox+24%2F7;%5B!%5D+Access+granted.+Welcome%2C+operator." alt="Typing SVG" /></a>
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=160&text=H4WKZ%E2%80%A2HD&fontSize=90&fontColor=ff2a6d&fontAlign=50&fontAlignY=50&stroke=05d9e8&strokeWidth=2&desc=%2F%2F%20NETRUNNER%20%E2%80%94%20SECTOR%20PACA%20%2F%2F&descSize=16&descAlignY=85&descAlign=50" width="100%"/>
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2600&pause=800&color=05D9E8&center=true&vCenter=true&width=700&lines=%E2%96%B8+JACKING+IN...;%E2%96%B8+INFRASTRUCTURE+%2F%2F+CYBERSECURITY;%E2%96%B8+BLUE+TEAM+%2F%2F+DETECTION+%2F%2F+HARDENING;%E2%96%B8+CLOUD+SECURITY+%2F%2F+AZURE+%E2%80%A2+AWS+%E2%80%A2+GCP;%E2%96%B8+ICE+BREACHED.+WELCOME+CHOOM." alt="Typing SVG" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:05d9e8,40:7700ff,60:ff2a6d,100:0d0221&height=4" width="100%"/>
+
+<br/><br/>
+
+<a href="https://hawkzhd.ovh"><img src="https://img.shields.io/badge/%E2%97%86_PORTFOLIO-hawkzhd.ovh-ff2a6d?style=for-the-badge&labelColor=0d0221"/></a>
+<a href="https://ferhac.fr"><img src="https://img.shields.io/badge/%E2%97%86_FERHAC-ferhac.fr-05d9e8?style=for-the-badge&labelColor=0d0221"/></a>
+<img src="https://komarev.com/ghpvc/?username=h4wkzHD&label=%E2%97%86%20SIGNAL&color=7700ff&style=for-the-badge&labelColor=0d0221"/>
+
+</div>
 
 <br/>
 
-<a href="https://hawkzhd.ovh"><img src="https://img.shields.io/badge/PORTFOLIO-hawkzhd.ovh-00ff9f?style=for-the-badge&logo=hackthebox&logoColor=00ff9f&labelColor=0d1117"/></a>
-<a href="https://wiki.hawkzhd.ovh"><img src="https://img.shields.io/badge/WIKI-wiki.hawkzhd.ovh-00b8ff?style=for-the-badge&logo=bookstack&logoColor=00b8ff&labelColor=0d1117"/></a>
-<a href="https://ferhac.fr"><img src="https://img.shields.io/badge/FERHAC-ferhac.fr-ff003c?style=for-the-badge&logo=microsoft&logoColor=ff003c&labelColor=0d1117"/></a>
-<img src="https://komarev.com/ghpvc/?username=h4wkzHD&label=PROFILE%20HITS&color=00ff9f&style=for-the-badge&labelColor=0d1117"/>
+```ini
+░█▀▀░█░█░█▀▄░█▀▀░█▀▄░█▀▄░█▀▀░█▀▀░█░█
+░█░░░░█░░█▀▄░█▀▀░█▀▄░█▀▄░█▀▀░█░░░█▀▄     >> PROFILE // DECRYPTED
+░▀▀▀░░▀░░▀▀░░▀▀▀░▀░▀░▀▀░░▀▀▀░▀▀▀░▀░▀
 
-</div>
+[ RUNNER ]
+  alias ........ h4wkzHD
+  name ......... Dylan
+  sector ....... Var // PACA // FR
+  class ........ Infra & Security Operator
 
----
+[ IMPLANTS ]
+  edu .......... Bachelor AIS — Administrateur d'Infrastructures Sécurisées
+  edu .......... Mastère — en cours (alternance)
+  corp ......... Co-fondateur @ FERHAC — sécurité Microsoft 365 / Copilot pour PME
 
-### `> whoami`
-
-```bash
-┌──(h4wkz㉿homelab)-[~]
-└─$ cat /etc/operator.conf
-
-[identity]
-  name        = "Dylan"
-  handle      = "h4wkzHD"
-  location    = "Var, PACA — France 🇫🇷"
-  role        = "Alternant IT — Infrastructure, Support & Sécurité"
-  education   = ["Bachelor AIS — Administrateur d'Infrastructures Sécurisées", "Mastère (en cours, alternance)"]
-  side_quest  = "Co-fondateur @ FERHAC — sécurité Microsoft 365 / Copilot pour PME"
-
-[focus]
-  blue_team   = ["SOC", "SIEM", "Detection Engineering", "MITRE ATT&CK"]
-  red_team    = ["Audit", "Vuln Scanning", "Hardening review"]
-  cloud       = ["Azure", "AWS", "GCP"]
-  automation  = ["Ansible", "Python", "Bash"]
-
-[status]
-  uptime      = "learning --forever"
-  coffee      = true
+[ SUBROUTINES ]
+  defense ...... SOC • SIEM • Detection Engineering • MITRE ATT&CK
+  offense ...... Audit • Vuln Scanning • Hardening review
+  cloud ........ Azure • AWS • GCP
+  automation ... Ansible • Python • Bash
 ```
 
----
-
-### `> ls ./projects --featured`
+<br/>
 
 <div align="center">
 
-<a href="https://github.com/h4wkzHD/vulnscan-pro"><img src="https://github-readme-stats.vercel.app/api/pin/?username=h4wkzHD&repo=vulnscan-pro&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff9f&icon_color=00ff9f&text_color=c9d1d9"/></a>
-<a href="https://github.com/h4wkzHD/ansible-homelab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=h4wkzHD&repo=ansible-homelab&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff9f&icon_color=00ff9f&text_color=c9d1d9"/></a>
+### `◢ ARSENAL ◣`
 
-</div>
+<img src="https://img.shields.io/badge/Kali_Linux-0d0221?style=flat-square&logo=kalilinux&logoColor=05d9e8"/>
+<img src="https://img.shields.io/badge/Wazuh-0d0221?style=flat-square&logo=wazuh&logoColor=05d9e8"/>
+<img src="https://img.shields.io/badge/OpenSearch-0d0221?style=flat-square&logo=opensearch&logoColor=05d9e8"/>
+<img src="https://img.shields.io/badge/Grafana-0d0221?style=flat-square&logo=grafana&logoColor=ff2a6d"/>
+<img src="https://img.shields.io/badge/MITRE_ATT%26CK-0d0221?style=flat-square&logoColor=ff2a6d"/>
+<br/>
+<img src="https://img.shields.io/badge/Proxmox-0d0221?style=flat-square&logo=proxmox&logoColor=ff2a6d"/>
+<img src="https://img.shields.io/badge/Azure-0d0221?style=flat-square&logo=microsoftazure&logoColor=05d9e8"/>
+<img src="https://img.shields.io/badge/AWS-0d0221?style=flat-square&logo=amazonwebservices&logoColor=ff2a6d"/>
+<img src="https://img.shields.io/badge/Google_Cloud-0d0221?style=flat-square&logo=googlecloud&logoColor=05d9e8"/>
+<img src="https://img.shields.io/badge/Microsoft_365-0d0221?style=flat-square&logo=microsoft&logoColor=ff2a6d"/>
+<img src="https://img.shields.io/badge/Cloudflare-0d0221?style=flat-square&logo=cloudflare&logoColor=05d9e8"/>
+<br/>
+<img src="https://img.shields.io/badge/Ansible-0d0221?style=flat-square&logo=ansible&logoColor=ff2a6d"/>
+<img src="https://img.shields.io/badge/Python-0d0221?style=flat-square&logo=python&logoColor=05d9e8"/>
+<img src="https://img.shields.io/badge/Bash-0d0221?style=flat-square&logo=gnubash&logoColor=ff2a6d"/>
+<img src="https://img.shields.io/badge/Git-0d0221?style=flat-square&logo=git&logoColor=05d9e8"/>
 
-| | Projet | Description | Stack |
-|:-:|---|---|---|
-| 🛡️ | **[VulnScan Pro](https://github.com/h4wkzHD/vulnscan-pro)** | Outil CLI d'audit de sécurité automatisé, génération de rapports PDF | `Python` |
-| 👁️ | **SOC Homelab** <!-- TODO: lien vers le repo --> | SIEM maison avec règles de détection mappées MITRE ATT&CK, wiki FR + scripts d'automatisation | `Wazuh` `OpenSearch` `Grafana` `Proxmox LXC` |
-| ⚙️ | **[ansible-homelab](https://github.com/h4wkzHD/ansible-homelab)** | Automatisation et provisioning de mon homelab | `Ansible` `YAML` `Proxmox` |
-| 🚀 | **[Hawk Spaces](https://hs.hawkzhd.ovh)** | PWA collaborative : workspaces, Kanban, messagerie, calendrier, gamification | `Next.js 15` `Supabase` `Tailwind` |
+<br/><br/>
 
----
+### `◢ UPGRADE PATH ◣`
 
-### `> nmap -sV --top-skills localhost`
+| STATUS | CERT |
+|:-:|:--|
+| 🟣 **INSTALLED** | Bachelor AIS — Administrateur d'Infrastructures Sécurisées |
+| ⬜ queued | CompTIA Security+ |
+| ⬜ queued | Microsoft Azure Security Engineer |
+| ⬜ queued | Azure Solutions Architect Expert |
+| ⬜ queued | AWS Solutions Architect Associate |
+| ⬜ queued | AWS Security Specialty |
+| ⬜ queued | Google Professional Cloud Architect |
+| ⬜ queued | ISO/IEC 27001 Lead Implementer |
+| ⬜ queued | CKA — Certified Kubernetes Administrator |
 
-```
-PORT      STATE  SERVICE         VERSION
-22/tcp    open   linux           Debian / Ubuntu / Kali — daily driver
-443/tcp   open   cloud           Azure · AWS · GCP
-1514/tcp  open   siem            Wazuh · OpenSearch · Grafana
-8006/tcp  open   virtualization  Proxmox VE · LXC · VMs
-5986/tcp  open   windows         Active Directory · M365 · Intune
-9090/tcp  open   automation      Ansible · Python · Bash · PowerShell
-```
+<br/>
 
-<div align="center">
+### `◢ DATASTREAM ◣`
 
-**🔐 Sécurité & Réseau**<br/>
-<img src="https://img.shields.io/badge/Kali_Linux-0d1117?style=for-the-badge&logo=kalilinux&logoColor=00ff9f"/>
-<img src="https://img.shields.io/badge/Wazuh-0d1117?style=for-the-badge&logo=wazuh&logoColor=00b8ff"/>
-<img src="https://img.shields.io/badge/OpenSearch-0d1117?style=for-the-badge&logo=opensearch&logoColor=00b8ff"/>
-<img src="https://img.shields.io/badge/Grafana-0d1117?style=for-the-badge&logo=grafana&logoColor=F46800"/>
-<img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=1679A7"/>
-<img src="https://img.shields.io/badge/MITRE_ATT%26CK-0d1117?style=for-the-badge&logoColor=ff003c"/>
-
-**☁️ Cloud & Infra**<br/>
-<img src="https://img.shields.io/badge/Proxmox-0d1117?style=for-the-badge&logo=proxmox&logoColor=E57000"/>
-<img src="https://img.shields.io/badge/Azure-0d1117?style=for-the-badge&logo=microsoftazure&logoColor=0078D4"/>
-<img src="https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900"/>
-<img src="https://img.shields.io/badge/Google_Cloud-0d1117?style=for-the-badge&logo=googlecloud&logoColor=4285F4"/>
-<img src="https://img.shields.io/badge/Microsoft_365-0d1117?style=for-the-badge&logo=microsoft&logoColor=00b8ff"/>
-<img src="https://img.shields.io/badge/Cloudflare-0d1117?style=for-the-badge&logo=cloudflare&logoColor=F38020"/>
-<img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED"/>
-
-**⚙️ Automation & Dev**<br/>
-<img src="https://img.shields.io/badge/Ansible-0d1117?style=for-the-badge&logo=ansible&logoColor=EE0000"/>
-<img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=FFD43B"/>
-<img src="https://img.shields.io/badge/Bash-0d1117?style=for-the-badge&logo=gnubash&logoColor=00ff9f"/>
-<img src="https://img.shields.io/badge/PowerShell-0d1117?style=for-the-badge&logo=powershell&logoColor=5391FE"/>
-<img src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=3FCF8E"/>
-<img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032"/>
-
-</div>
-
----
-
-### `> cat ~/roadmap/certifications.log`
-
-```diff
-# Objectif : cloud + cybersécurité (défensive & offensive), employable à l'international
-
-+ [▓▓▓▓▓▓▓▓▓▓] Bachelor AIS — Administrateur d'Infrastructures Sécurisées
-! [░░░░░░░░░░] CompTIA Security+
-! [░░░░░░░░░░] Microsoft Azure Security Engineer (AZ-500)
-- [░░░░░░░░░░] Azure Solutions Architect Expert
-- [░░░░░░░░░░] AWS Solutions Architect Associate
-- [░░░░░░░░░░] AWS Security Specialty
-- [░░░░░░░░░░] Google Professional Cloud Architect
-- [░░░░░░░░░░] ISO/IEC 27001 Lead Implementer (PECB)
-- [░░░░░░░░░░] CKA — Certified Kubernetes Administrator
-```
-
----
-
-### `> ./telemetry --stats`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=h4wkzHD&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff9f&icon_color=00ff9f&text_color=c9d1d9&rank_icon=github&count_private=true"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=h4wkzHD&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00ff9f&text_color=c9d1d9"/>
-
-<img src="https://streak-stats.demolab.com?user=h4wkzHD&theme=chartreuse-dark&hide_border=true&background=0d1117&ring=00ff9f&fire=ff003c&currStreakLabel=00ff9f&sideLabels=00b8ff&dates=8b949e&stroke=21262d" width="70%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=h4wkzHD&bg_color=0d1117&color=00ff9f&line=00ff9f&point=ff003c&area=true&area_color=00ff9f&hide_border=true&custom_title=%3E%20contribution_traffic.pcap" width="100%"/>
-
-</div>
-
----
-
-### `> tail -f /var/log/snake.log`
-
-<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/h4wkzHD/h4wkzHD/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/h4wkzHD/h4wkzHD/output/github-snake.svg"/>
-  <img alt="snake eating contributions" src="https://raw.githubusercontent.com/h4wkzHD/h4wkzHD/output/github-snake-dark.svg"/>
+  <img alt="snake" src="https://raw.githubusercontent.com/h4wkzHD/h4wkzHD/output/github-snake-dark.svg"/>
 </picture>
-</div>
 
----
+<br/><br/>
 
-<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=13&duration=3000&pause=1500&color=FF2A6D&center=true&vCenter=true&width=500&lines=%2F%2F+CONNECTION+TERMINATED+%2F%2F;%2F%2F+STAY+FROSTY%2C+RUNNER+%2F%2F" alt="footer"/>
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║  "Defense is a process, not a product."                      ║
-║   [ SYSTEM ] session closed — connection terminated by host  ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9f,50:0d1117,100:000000&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0221,40:ff2a6d,60:7700ff,100:05d9e8&height=4" width="100%"/>
 
 </div>
