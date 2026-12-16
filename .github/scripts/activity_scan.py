@@ -66,6 +66,52 @@ def fetch(user, token):
     return data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
 
 
+def fetch_public(user):
+    """Read the public profile calendar (includes private contributions when the
+    'Private contributions' profile setting is on). No token needed."""
+    import re
+    req = urllib.request.Request(f"https://github.com/users/{user}/contributions",
+                                 headers={"User-Agent": "Mozilla/5.0 activity-scan"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        html = r.read().decode("utf-8", "replace")
+    return parse_public(html)
+
+
+def parse_public(html):
+    import re
+    attr = re.compile(r'([\w-]+)="([^"]*)"')
+    cells = {}
+    for tag in re.findall(r'<td\b[^>]*ContributionCalendar-day[^>]*>', html):
+        a = dict(attr.findall(tag))
+        if "data-date" in a:
+            cells[a.get("id", "")] = {"date": a["data-date"], "level": int(a.get("data-level", 0) or 0)}
+    counts = {}
+    for tag_attrs, text in re.findall(r'<tool-tip\b([^>]*)>(.*?)</tool-tip>', html, re.S):
+        target = dict(attr.findall(tag_attrs)).get("for")
+        m = re.match(r'\s*([\d,]+)\s+contribution', text)
+        counts[target] = int(m.group(1).replace(",", "")) if m else 0
+    if not cells:
+        raise ValueError("no calendar cells found")
+    names = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
+    days = sorted(
+        ({"date": c["date"], "contributionCount": counts.get(cid, 0),
+          "contributionLevel": names[min(c["level"], 4)],
+          "weekday": (dt.date.fromisoformat(c["date"]).weekday() + 1) % 7}
+         for cid, c in cells.items()),
+        key=lambda d: d["date"])
+    weeks, cur = [], []
+    for d in days:
+        if d["weekday"] == 0 and cur:
+            weeks.append({"contributionDays": cur})
+            cur = []
+        cur.append(d)
+    if cur:
+        weeks.append({"contributionDays": cur})
+    m = re.search(r'([\d,]+)\s+contributions?\s+in\s+the\s+last\s+year', html)
+    total = int(m.group(1).replace(",", "")) if m else sum(d["contributionCount"] for d in days)
+    return {"totalContributions": total, "weeks": weeks}
+
+
 def demo_calendar():
     random.seed(7)
     start = dt.date.today() - dt.timedelta(days=364)
@@ -220,7 +266,14 @@ def main():
     ap.add_argument("--demo", action="store_true")
     ap.add_argument("--delay", type=float, default=11.5, help="seconds to wait (lets the terminal finish first)")
     a = ap.parse_args()
-    cal = demo_calendar() if a.demo else fetch(a.user, os.environ["GITHUB_TOKEN"])
+    if a.demo:
+        cal = demo_calendar()
+    else:
+        try:
+            cal = fetch_public(a.user)
+        except Exception as e:  # fall back to the GraphQL API
+            print(f"public calendar unavailable ({e}), using API")
+            cal = fetch(a.user, os.environ["GITHUB_TOKEN"])
     os.makedirs(a.out, exist_ok=True)
     for th in THEMES:
         with open(os.path.join(a.out, f"scan-{th}.svg"), "w", encoding="utf-8") as f:
